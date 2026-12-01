@@ -1,0 +1,17 @@
+{
+  "student": "Нигаматуллин Ислам",
+  "age": 18,
+  "modules": [
+    "github",
+    "html",
+    "git bash",
+    "git",
+    "ssh"
+  ],
+  "deploy": {
+    "group": "ИР11-26-11",
+    "path": "ir11_26_11/nigamatullin",
+    "host": "45.147.178.218"
+  },
+  "generatedAt": "2026-12-01T14:26:14.067Z"
+}
